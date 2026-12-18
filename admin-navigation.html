@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Admin – Navigation menu – HumnIQ Resource Centre design</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover{color:#1e33cc}
+.ib{border:none;background:#f8fafc;border-radius:6px;width:30px;height:30px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+</style>
+
+<style>body>div{padding-bottom:52px}.wtbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:#0f172a;font-family:"Open Sans",sans-serif;font-size:12px}.wtl{color:#94a3b8;font-weight:600;margin-right:8px;text-transform:uppercase;letter-spacing:.06em}.wt{color:#e2e8f0;padding:6px 10px;border-radius:6px;text-decoration:none}.wt:hover{background:#1e293b;color:#fff}.wt.on{background:#86fc0a;color:#19395f;font-weight:700}</style>
+</head>
+<body>
+
+<div style="font-family:'Open Sans',sans-serif;color:#334155;min-height:100vh;box-sizing:border-box;display:flex;flex-wrap:wrap">
+
+<nav aria-label="Super Admin" style="flex:0 0 215px;background:#19395f;display:flex;flex-direction:column;gap:12px;padding:0 8px 24px;box-sizing:border-box">
+<div style="height:50px;margin-bottom:8px;display:flex;align-items:center;padding:0 6px"><img src="humniq-logo.png" alt="HumnIQ" style="height:18px;width:auto"></div>
+<a href="#" style="height:44px;border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 10px;color:#ffffff;font-size:14px;font-weight:500"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><path d="M17 11v6M14 14h6"></path></svg>Admin Management</a>
+<a href="#" style="height:44px;border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 10px;color:#ffffff;font-size:14px;font-weight:500"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14"></path><path d="M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01"></path></svg>Organisations</a>
+<a href="admin-documents.html" aria-current="page" style="height:44px;border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 10px;background:#86fc0a;color:#19395f;font-size:14px;font-weight:600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#19395f" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2z"></path><path d="M11 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7"></path></svg>Resource Centre</a>
+</nav>
+
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column">
+<header style="height:56px;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:0 24px">
+<a href="index.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#19395f;border:1px solid #19395f;border-radius:8px;padding:7px 14px">View public site</a>
+<span style="width:32px;height:32px;border-radius:50%;background:#f69bf3;color:#19395f;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center">SA</span>
+<span style="font-size:14px;font-weight:600;color:#475569">Super Admin</span>
+</header>
+
+<div style="border-bottom:1px solid #e2e8f0;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:4px">
+<h1 style="margin:0;font-size:24px;font-weight:600;color:#19395f">Resource Centre</h1>
+<p style="margin:0;font-size:14px;font-weight:500;color:#19395f">Manage the documents, guides and menu shown on the public Resource Centre.</p>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<button type="button" style="font:inherit;height:40px;padding:0 20px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;color:#19395f;font-size:14px;font-weight:600;cursor:pointer">Discard</button>
+<button type="button" style="font:inherit;height:40px;padding:0 20px;border:none;background:#19395f;border-radius:8px;color:#ffffff;font-size:14px;font-weight:600;cursor:pointer">Save menu</button>
+</div>
+</div>
+
+<div role="tablist" style="display:flex;gap:32px;padding:0 20px;border-bottom:1px solid #e2e8f0;font-size:16px;flex-wrap:wrap">
+<a role="tab" aria-selected="false" href="admin-documents.html" style="padding:12px 0;color:#64748b">Documents</a>
+<a role="tab" aria-selected="false" href="admin-page-builder.html" style="padding:12px 0;color:#64748b">Pages</a>
+<a role="tab" aria-selected="true" href="admin-navigation.html" style="padding:12px 0;color:#19395f;font-weight:600;border-bottom:2px solid #19395f">Navigation</a>
+<a role="tab" aria-selected="false" href="admin-navigation.html" style="padding:12px 0;color:#64748b">Categories</a>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;padding:20px;align-items:flex-start">
+<section aria-labelledby="mh" style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:2px">
+<h2 id="mh" style="margin:0;font-size:16px;font-weight:600;color:#19395f">Main menu</h2>
+<p style="margin:0;font-size:13px;color:#64748b">Drag items to reorder. Drag right to place an item under another.</p>
+</div>
+<button type="button" style="font:inherit;height:36px;padding:0 16px;border:none;background:#86fc0a;border-radius:8px;color:#19395f;font-size:13px;font-weight:600;cursor:pointer">+ Add menu item</button>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:8px;font-size:14px">
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#ffffff">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg>
+<span style="font-weight:600;color:#020617;flex:1">Home</span><span style="font-size:12px;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px">Page</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#ffffff">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg>
+<span style="font-weight:600;color:#020617;flex:1">Guides</span><span style="font-size:12px;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px">Page group · 9 pages</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-left:32px">
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;background:#ffffff;font-size:13px"><svg width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg><span style="flex:1;color:#020617">Getting started</span><span style="font-size:12px;color:#64748b">Page</span></div>
+<div style="display:flex;align-items:center;gap:12px;border:2px solid #263fe8;border-radius:10px;padding:8px 12px;background:#eef1fe;font-size:13px;box-shadow:0 8px 20px rgba(38,63,232,.18);transform:translateX(12px)"><svg width="14" height="14" viewBox="0 0 24 24" fill="#263fe8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg><span style="flex:1;color:#020617;font-weight:600">People Survey</span><span style="font-size:12px;color:#263fe8;font-weight:600">Moving…</span></div>
+<div style="height:4px;border-radius:2px;background:#263fe8;margin:0 0 0 12px"></div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;background:#ffffff;font-size:13px"><svg width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg><span style="flex:1;color:#020617">Incidents</span><span style="font-size:12px;color:#64748b">Page</span></div>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#ffffff">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg>
+<span style="font-weight:600;color:#020617;flex:1">Documents</span><span style="font-size:12px;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px">All categories</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#ffffff">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#94a3b8" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg>
+<span style="font-weight:600;color:#020617;flex:1">FAQs</span><span style="font-size:12px;color:#475569;background:#f1f5f9;padding:2px 8px;border-radius:999px">Page</span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;border:1px dashed #cbd5e1;border-radius:10px;padding:10px 12px;background:#f8fafc;color:#64748b">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#cbd5e1" aria-hidden="true"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg>
+<span style="flex:1">Training videos</span><span style="font-size:12px;background:#f1f5f9;padding:2px 8px;border-radius:999px">Hidden</span>
+</div>
+</div>
+</section>
+
+<aside aria-label="Menu item" style="flex:1 1 320px;max-width:380px;border:1px solid #e2e8f0;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px;font-size:13px">
+<h2 style="margin:0;font-size:16px;font-weight:600;color:#19395f">Edit menu item</h2>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="lb" style="font-weight:600;color:#020617">Label</label>
+<input id="lb" value="People Survey" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;color:#020617">
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-weight:600;color:#020617">Links to</span>
+<label style="display:flex;gap:8px;align-items:center"><input type="radio" name="lt" checked style="accent-color:#19395f">A page</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="radio" name="lt" style="accent-color:#19395f">A document category</label>
+<label style="display:flex;gap:8px;align-items:center"><input type="radio" name="lt" style="accent-color:#19395f">An external link</label>
+<label for="pg" style="position:absolute;left:-9999px">Page</label>
+<select id="pg" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>People Survey (and its 4 sub-pages)</option></select>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #e2e8f0;padding-top:14px">
+<label for="vis" style="font-weight:600;color:#020617">Visible in menu</label>
+<input id="vis" type="checkbox" checked style="width:18px;height:18px;accent-color:#19395f">
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #e2e8f0;padding-top:14px">
+<span style="font-weight:600;color:#020617">Preview</span>
+<div style="background:#19395f;border-radius:8px;padding:12px 14px;display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#ffffff">
+<span>Home</span><span style="color:#86fc0a;font-weight:600">Guides</span><span>Documents</span><span>FAQs</span>
+</div>
+<div style="border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:12px">
+<span style="color:#64748b">Guides</span><span>Getting started</span><span style="font-weight:600;color:#19395f">People Survey</span><span>Incidents</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+
+<nav aria-label="Design walkthrough" class="wtbar"><span class="wtl">Design walkthrough</span><a href="index.html" class="wt">1. Resource Centre home</a><a href="category.html" class="wt">2. Document library</a><a href="guide.html" class="wt">3. Application guide</a><a href="admin-documents.html" class="wt">4. Admin: Documents</a><a href="admin-page-builder.html" class="wt">5. Admin: Page builder</a><a href="admin-navigation.html" class="wt on">6. Admin: Navigation</a></nav>
+</body>
+</html>
