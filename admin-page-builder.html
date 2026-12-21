@@ -10,6 +10,37 @@
 body{margin:0;background:#ffffff}
 a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover{color:#1e33cc}
 .tb{font:inherit;width:34px;height:32px;border:none;background:transparent;border-radius:6px;cursor:pointer;color:#334155;font-size:13px;font-weight:600}
+
+.mo{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.25);font-family:'Open Sans',sans-serif}
+.mo:target{display:flex}
+.cm{background:#fff;border-radius:8px;box-shadow:0 2px 4px -2px rgba(0,0,0,.1),0 4px 6px -1px rgba(0,0,0,.1);padding:24px;min-width:500px;max-width:90vw;max-height:90vh;box-sizing:border-box;display:flex;flex-direction:column;gap:32px;overflow:auto}
+.mh{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mh h2{margin:0;font-size:18px;font-weight:600;color:#1e293b;display:flex;align-items:center;gap:6px}
+.mx{display:flex;color:#000}.mx:hover{opacity:.7;color:#000}
+.mb{max-width:450px;display:flex;flex-direction:column;gap:16px;font-size:14px;color:#64748b;line-height:1.5}
+.mb p{margin:0}
+.mi{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#475569}.mi b{font-weight:600}
+.mw{display:flex;gap:12px;align-items:flex-start;border:1px solid #fde68a;background:#fffbeb;border-radius:6px;padding:12px 16px;font-size:12px;color:#92400e}
+.mf{display:flex;gap:12px}
+.bc,.bk,.bd{flex:1;height:40px;border-radius:8px;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.bc{background:#fff;border:1px solid #e2e8f0;color:#000;box-shadow:0 1px 2px rgba(0,0,0,.05)}.bc:hover{background:#f8fafc;color:#000}
+.bk{background:#19395f;color:#fff}.bk:hover{background:#152d4a;color:#fff}
+.bd{background:#dc2626;color:#fff}.bd:hover{background:#b91c1c;color:#fff}
+.fm{background:#fff;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);width:560px;max-width:90vw;max-height:90vh;display:flex;flex-direction:column}
+.fh{display:flex;align-items:center;border-bottom:1px solid #e5e7eb;padding:24px 28px}
+.fh h2{flex:1;margin:0;font-size:18px;font-weight:600;color:#020617}
+.fb{padding:20px 28px;overflow:auto;display:flex;flex-direction:column;gap:16px}
+.fl{display:block;margin-bottom:8px;font-size:14px;font-weight:500;line-height:20px;color:#334155}.fl i{font-style:normal;color:#ef4444}
+.fi{box-sizing:border-box;display:block;width:100%;height:40px;border:1px solid #e2e8f0;border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;background:#fff;color:#020617;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+textarea.fi{height:auto;resize:vertical}
+.fhint{margin-top:6px;font-size:12px;color:#64748b}
+.fc{display:flex;align-items:center;gap:8px;font-size:14px;color:#334155}.fc input{width:16px;height:16px;accent-color:#19395f}
+.fd{border:1px dashed #cbd5e1;border-radius:8px;background:#f8fafc;padding:18px;text-align:center;font-size:13px;color:#64748b}
+.ff{display:flex;justify-content:flex-end;gap:12px;border-top:1px solid #e2e8f0;padding:20px 24px}
+.bo,.bn{height:40px;padding:0 24px;border-radius:8px;font-size:14px;font-weight:600;display:flex;align-items:center;box-sizing:border-box}
+.bo{border:1px solid #19395f;color:#19395f;background:#fff}.bo:hover{color:#19395f;background:#f8fafc}
+.bn{background:#19395f;color:#fff}.bn:hover{background:#152d4a;color:#fff}
+.lnk-del{font-size:14px;font-weight:600;color:#dc2626;display:flex;align-items:center;margin-right:auto}.lnk-del:hover{color:#b91c1c}
 </style>
 
 <style>body>div{padding-bottom:52px}.wtbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:#0f172a;font-family:"Open Sans",sans-serif;font-size:12px}.wtl{color:#94a3b8;font-weight:600;margin-right:8px;text-transform:uppercase;letter-spacing:.06em}.wt{color:#e2e8f0;padding:6px 10px;border-radius:6px;text-decoration:none}.wt:hover{background:#1e293b;color:#fff}.wtsep{width:1px;height:22px;background:#334155;margin:0 10px}.wt.on{background:#86fc0a;color:#19395f;font-weight:700}</style>
@@ -26,30 +57,52 @@ a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover
 </nav>
 
 <div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column">
-<header style="min-height:56px;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;gap:16px;padding:8px 24px;flex-wrap:wrap;box-sizing:border-box">
+<header style="height:56px;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:0 24px">
+<a href="index.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#19395f;border:1px solid #19395f;border-radius:8px;padding:7px 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#19395f" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"></path></svg>View public site</a>
+<span style="width:32px;height:32px;border-radius:50%;background:#f69bf3;color:#19395f;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center">SA</span>
+<span style="font-size:14px;font-weight:600;color:#475569">Super Admin</span>
+</header>
+
+<div style="border-bottom:1px solid #e2e8f0;padding:16px 20px;display:flex;flex-direction:column;gap:4px">
+<h1 style="margin:0;font-size:24px;font-weight:600;color:#19395f">Resource Centre</h1>
+<p style="margin:0;font-size:14px;font-weight:500;color:#19395f">Manage the documents, guides and menu shown on the public Resource Centre.</p>
+</div>
+
+<div role="tablist" style="display:flex;gap:32px;padding:0 20px;border-bottom:1px solid #e2e8f0;font-size:16px;flex-wrap:wrap">
+<a role="tab" aria-selected="false" href="admin-documents.html" style="padding:12px 0;color:#64748b">Documents</a>
+<a role="tab" aria-selected="true" href="admin-page-builder.html" style="padding:12px 0;color:#19395f;font-weight:600;border-bottom:2px solid #19395f">Pages</a>
+<a role="tab" aria-selected="false" href="admin-navigation.html" style="padding:12px 0;color:#64748b">Navigation</a>
+<a role="tab" aria-selected="false" href="admin-categories.html" style="padding:12px 0;color:#64748b">Categories</a>
+</div>
+
+<div style="min-height:56px;border-bottom:1px solid #e2e8f0;display:flex;align-items:center;gap:16px;padding:8px 20px;flex-wrap:wrap;box-sizing:border-box;background:#ffffff">
 <a href="admin-documents.html" style="display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#475569"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Pages</a>
 <span style="font-size:16px;font-weight:600;color:#19395f">Launching a People Survey</span>
 <span style="background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px">Draft · saved 10:42</span>
 <div style="margin-left:auto;display:flex;gap:10px;flex-wrap:wrap">
 <a href="guide.html" style="height:38px;display:flex;align-items:center;gap:6px;padding:0 16px;border:1px solid #e2e8f0;border-radius:8px;color:#19395f;font-size:14px;font-weight:600"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#19395f" stroke-width="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>Preview</a>
-<button type="button" style="font:inherit;height:38px;padding:0 16px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;color:#19395f;font-size:14px;font-weight:600;cursor:pointer">Save draft</button>
-<button type="button" style="font:inherit;height:38px;padding:0 18px;border:none;background:#19395f;border-radius:8px;color:#ffffff;font-size:14px;font-weight:600;cursor:pointer">Publish</button>
+<a href="#c-draft" style="height:38px;display:flex;align-items:center;padding:0 16px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;color:#19395f;font-size:14px;font-weight:600;box-sizing:border-box">Save draft</a>
+<a href="#c-publish" style="height:38px;display:flex;align-items:center;padding:0 18px;background:#19395f;border-radius:8px;color:#ffffff;font-size:14px;font-weight:600;box-sizing:border-box">Publish</a>
 </div>
-</header>
+</div>
 
 <div style="display:flex;flex-wrap:wrap;flex:1;background:#f6f7f8">
 <main style="flex:999 1 520px;min-width:0;padding:24px;display:flex;justify-content:center">
 <div style="width:100%;max-width:780px;background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;display:flex;flex-direction:column">
 <div role="toolbar" aria-label="Formatting" style="display:flex;gap:2px;padding:8px 12px;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;align-items:center">
+<button type="button" class="tb" aria-label="Undo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10a6 6 0 0 1 0 12h-3"></path></svg></button>
+<button type="button" class="tb" aria-label="Redo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="m15 14 5-5-5-5"></path><path d="M20 9H10a6 6 0 0 0 0 12h3"></path></svg></button>
+<span style="width:1px;height:20px;background:#e2e8f0;margin:0 6px"></span>
+<label for="bt" style="position:absolute;left:-9999px">Text style</label><select id="bt" style="font:inherit;font-size:13px;height:30px;border:1px solid #e2e8f0;border-radius:6px;padding:0 6px;color:#334155;background:#ffffff"><option>Paragraph</option><option>Heading 2</option><option>Heading 3</option><option>Quote</option></select>
+<span style="width:1px;height:20px;background:#e2e8f0;margin:0 6px"></span>
 <button type="button" class="tb" aria-label="Bold" style="font-weight:800">B</button>
 <button type="button" class="tb" aria-label="Italic" style="font-style:italic">I</button>
 <button type="button" class="tb" aria-label="Underline" style="text-decoration:underline">U</button>
-<span style="width:1px;height:20px;background:#e2e8f0;margin:0 6px"></span>
-<button type="button" class="tb" aria-label="Heading">H2</button>
-<button type="button" class="tb" aria-label="Bulleted list"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"></path></svg></button>
 <button type="button" class="tb" aria-label="Link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"></path></svg></button>
-<button type="button" class="tb" aria-label="Image"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><path d="m21 17-5-5-9 8"></path></svg></button>
-<button type="button" class="tb" aria-label="Table"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 10h18M9 10v10"></path></svg></button>
+<span style="width:1px;height:20px;background:#e2e8f0;margin:0 6px"></span>
+<button type="button" class="tb" aria-label="Bulleted list"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"></path></svg></button>
+<button type="button" class="tb" aria-label="Numbered list"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"></path><path d="M4 5h1v4M4 9h2M4 14h2l-2 3h2"></path></svg></button>
+<button type="button" class="tb" aria-label="Align"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h16"></path></svg></button>
 <span style="margin-left:auto;font-size:12px;color:#64748b">Autosaves as you type</span>
 </div>
 
@@ -59,29 +112,19 @@ a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover
 <p style="margin:0">This guide walks you through launching a People Survey, from choosing how links are delivered to sending the first invitations.</p>
 
 <div style="border:2px solid #263fe8;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;position:relative">
-<span style="position:absolute;top:-11px;left:12px;background:#263fe8;color:#ffffff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:6px">Callout block · Information</span>
+<span style="position:absolute;top:-11px;left:12px;background:#263fe8;color:#ffffff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:6px">Callout · Information</span>
 <div style="display:flex;gap:12px;background:#eff6ff;border-radius:8px;padding:12px 14px;font-size:14px;color:#1e3a8a"><strong>Before you start:</strong> make sure your organisation hierarchy is uploaded.</div>
 </div>
 
-<div style="border:1px dashed #cbd5e1;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px">
-<span style="font-size:11px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.06em">Steps block · 4 steps</span>
-<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:26px;height:26px;border-radius:50%;background:#19395f;color:#ffffff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center">1</span><span><strong style="color:#020617">Open People Survey.</strong> Select People Survey from the left menu…</span></div>
-<div style="display:flex;gap:12px;align-items:center"><span style="flex:none;width:26px;height:26px;border-radius:50%;background:#19395f;color:#ffffff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center">2</span><span><strong style="color:#020617">Choose a delivery mode.</strong> Decide how participants…</span></div>
-<a href="#" style="font-size:13px;font-weight:600">+ Add step</a>
-</div>
+<h2 style="margin:4px 0 0;font-size:20px;font-weight:600;color:#19395f">Step-by-step</h2>
+<ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px">
+<li><strong style="color:#020617">Open People Survey.</strong> Select People Survey from the left menu, then choose New survey.</li>
+<li><strong style="color:#020617">Choose a delivery mode.</strong> Decide how participants receive their link.</li>
+</ol>
 
 <div style="border:1px solid #e2e8f0;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,.08);padding:14px;display:flex;flex-direction:column;gap:10px">
 <span style="font-size:13px;font-weight:600;color:#020617">Add a block</span>
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;font-size:13px">
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Text</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Image</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Steps</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Callout</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">File download</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Video</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">Table</button>
-<button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:12px 8px;cursor:pointer;color:#19395f;font-weight:600">FAQ</button>
-</div>
+<span style="font-size:11px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.06em">Standard</span><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Heading</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Bulleted list</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Numbered list</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Quote</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Image</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Table</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Divider</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Checklist</button></div><span style="font-size:11px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.06em">Resource Centre</span><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Callout</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">File download</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">Video</button><button type="button" style="font:inherit;font-size:13px;border:1px solid #e2e8f0;background:#ffffff;border-radius:8px;padding:10px 8px;cursor:pointer;color:#19395f;font-weight:600">FAQ</button></div>
 </div>
 </div>
 </div>
@@ -90,17 +133,17 @@ a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover
 <aside aria-label="Page settings" style="flex:1 1 300px;max-width:340px;background:#ffffff;border-left:1px solid #e2e8f0;padding:20px;display:flex;flex-direction:column;gap:16px;font-size:13px">
 <h2 style="margin:0;font-size:16px;font-weight:600;color:#19395f">Page settings</h2>
 <div style="display:flex;flex-direction:column;gap:6px">
+<label for="pc" style="font-weight:600;color:#020617">Category</label>
+<select id="pc" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>Application guides</option></select>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
 <label for="pp" style="font-weight:600;color:#020617">Parent page</label>
-<select id="pp" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>Application guides › People Survey</option></select>
-<span style="color:#64748b">The menu and breadcrumbs update automatically.</span>
+<select id="pp" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>People Survey</option></select>
+<span style="color:#64748b">Sets where this page sits in the guide menu and breadcrumbs.</span>
 </div>
 <div style="display:flex;flex-direction:column;gap:6px">
 <label for="sl" style="font-weight:600;color:#020617">Web address</label>
 <div style="display:flex;align-items:center;border:1px solid #cbd5e1;border-radius:8px;height:38px;padding:0 10px;gap:2px"><span style="color:#64748b">…/guides/</span><input id="sl" value="launching-a-people-survey" style="font:inherit;font-size:13px;border:none;outline:none;flex:1;min-width:0;color:#020617"></div>
-</div>
-<div style="display:flex;flex-direction:column;gap:6px">
-<label for="tg" style="font-weight:600;color:#020617">Topic</label>
-<select id="tg" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>People Survey</option></select>
 </div>
 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #e2e8f0;padding-top:14px">
 <label for="nv" style="font-weight:600;color:#020617">Show in menu</label>
@@ -121,10 +164,14 @@ a{color:#263fe8;text-decoration:none}[style*="999px"]{white-space:nowrap}a:hover
 <div style="display:flex;justify-content:space-between"><span>Draft · today 10:42 · Jane P.</span><span style="color:#64748b">Current</span></div>
 <div style="display:flex;justify-content:space-between"><span>Published · 12 Dec · Sam W.</span><a href="#" style="font-weight:600">Compare</a></div>
 </div>
+<a href="#d-page" class="lnk-del" style="margin:auto 0 0;padding-top:14px;border-top:1px solid #e2e8f0;font-size:13px">Delete page</a>
 </aside>
 </div>
 </div>
 </div>
+<div class="mo" id="c-draft" role="dialog" aria-modal="true" aria-labelledby="c-draft-t"><div class="cm"><div class="mh"><h2 id="c-draft-t">Save draft</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb"><p style="font-weight:600">Save your changes as a draft?</p><p>The published version stays live until you publish these changes.</p></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bk">Save draft</a></div></div></div>
+<div class="mo" id="c-publish" role="dialog" aria-modal="true" aria-labelledby="c-publish-t"><div class="cm"><div class="mh"><h2 id="c-publish-t">Schedule page</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb"><p style="font-weight:600">Schedule “Launching a People Survey” to publish?</p><p>It will go live on 5 Jan 2027 at 9:00 am and appear in the Guides menu under People Survey.</p></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bk">Schedule</a></div></div></div>
+<div class="mo" id="d-page" role="dialog" aria-modal="true" aria-labelledby="d-page-t"><div class="cm"><div class="mh"><h2 id="d-page-t"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M11 7.79V12.83M11 15.81v-.46" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round"></path><path d="M5.48 9.86C7.89 5.12 9.09 2.75 11 2.75s3.11 2.37 5.52 7.11l.3.6c2 3.94 3 5.91 2.1 7.35-.9 1.44-3.14 1.44-7.62 1.44h-.6c-4.47 0-6.71 0-7.61-1.44-.9-1.44.1-3.41 2.1-7.35z" stroke="#DC2626" stroke-width="1.5" stroke-linejoin="round"></path></svg>Delete page</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb" style="gap:24px"><div style="display:flex;flex-direction:column;gap:8px"><p style="font-weight:700">Are you sure you want to delete this page?</p><p>Once deleted, the page is removed from the Resource Centre and its menu entry disappears.</p></div><div class="mi"><span>Page: <b>Launching a People Survey</b></span><span>Sub-pages: <b>None</b></span></div><div class="mw" role="alert"><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" style="flex:none;margin-top:1px"><path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"></path></svg><span>3 other guides link to this page. Their links will stop working.</span></div></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bd">Delete</a></div></div></div>
 
 <nav aria-label="Design walkthrough" class="wtbar"><span class="wtl">Public site · no login</span><a href="index.html" class="wt">1. Home</a><a href="category.html" class="wt">2. Document library</a><a href="guide.html" class="wt">3. Guide page</a><a href="faq.html" class="wt">4. FAQs</a><span class="wtsep"></span><span class="wtl" style="color:#f69bf3">Super Admin</span><a href="admin-documents.html" class="wt">5. Documents</a><a href="admin-page-builder.html" class="wt on">6. Page builder</a><a href="admin-navigation.html" class="wt">7. Navigation</a><a href="admin-categories.html" class="wt">8. Categories</a></nav>
 </body>

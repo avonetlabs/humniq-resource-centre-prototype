@@ -12,6 +12,37 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 .t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border-radius:12px;font-size:13px}
 .t th{background:#f1f5f9;color:#020617;font-weight:600;text-align:left;padding:12px 16px;font-size:12px}
 .t td{padding:12px 16px;border-top:1px solid #e2e8f0;color:#334155;vertical-align:middle}
+
+.mo{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.25);font-family:'Open Sans',sans-serif}
+.mo:target{display:flex}
+.cm{background:#fff;border-radius:8px;box-shadow:0 2px 4px -2px rgba(0,0,0,.1),0 4px 6px -1px rgba(0,0,0,.1);padding:24px;min-width:500px;max-width:90vw;max-height:90vh;box-sizing:border-box;display:flex;flex-direction:column;gap:32px;overflow:auto}
+.mh{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mh h2{margin:0;font-size:18px;font-weight:600;color:#1e293b;display:flex;align-items:center;gap:6px}
+.mx{display:flex;color:#000}.mx:hover{opacity:.7;color:#000}
+.mb{max-width:450px;display:flex;flex-direction:column;gap:16px;font-size:14px;color:#64748b;line-height:1.5}
+.mb p{margin:0}
+.mi{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#475569}.mi b{font-weight:600}
+.mw{display:flex;gap:12px;align-items:flex-start;border:1px solid #fde68a;background:#fffbeb;border-radius:6px;padding:12px 16px;font-size:12px;color:#92400e}
+.mf{display:flex;gap:12px}
+.bc,.bk,.bd{flex:1;height:40px;border-radius:8px;font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.bc{background:#fff;border:1px solid #e2e8f0;color:#000;box-shadow:0 1px 2px rgba(0,0,0,.05)}.bc:hover{background:#f8fafc;color:#000}
+.bk{background:#19395f;color:#fff}.bk:hover{background:#152d4a;color:#fff}
+.bd{background:#dc2626;color:#fff}.bd:hover{background:#b91c1c;color:#fff}
+.fm{background:#fff;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);width:560px;max-width:90vw;max-height:90vh;display:flex;flex-direction:column}
+.fh{display:flex;align-items:center;border-bottom:1px solid #e5e7eb;padding:24px 28px}
+.fh h2{flex:1;margin:0;font-size:18px;font-weight:600;color:#020617}
+.fb{padding:20px 28px;overflow:auto;display:flex;flex-direction:column;gap:16px}
+.fl{display:block;margin-bottom:8px;font-size:14px;font-weight:500;line-height:20px;color:#334155}.fl i{font-style:normal;color:#ef4444}
+.fi{box-sizing:border-box;display:block;width:100%;height:40px;border:1px solid #e2e8f0;border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;background:#fff;color:#020617;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+textarea.fi{height:auto;resize:vertical}
+.fhint{margin-top:6px;font-size:12px;color:#64748b}
+.fc{display:flex;align-items:center;gap:8px;font-size:14px;color:#334155}.fc input{width:16px;height:16px;accent-color:#19395f}
+.fd{border:1px dashed #cbd5e1;border-radius:8px;background:#f8fafc;padding:18px;text-align:center;font-size:13px;color:#64748b}
+.ff{display:flex;justify-content:flex-end;gap:12px;border-top:1px solid #e2e8f0;padding:20px 24px}
+.bo,.bn{height:40px;padding:0 24px;border-radius:8px;font-size:14px;font-weight:600;display:flex;align-items:center;box-sizing:border-box}
+.bo{border:1px solid #19395f;color:#19395f;background:#fff}.bo:hover{color:#19395f;background:#f8fafc}
+.bn{background:#19395f;color:#fff}.bn:hover{background:#152d4a;color:#fff}
+.lnk-del{font-size:14px;font-weight:600;color:#dc2626;display:flex;align-items:center;margin-right:auto}.lnk-del:hover{color:#b91c1c}
 </style>
 
 <style>body>div{padding-bottom:52px}.wtbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:#0f172a;font-family:"Open Sans",sans-serif;font-size:12px}.wtl{color:#94a3b8;font-weight:600;margin-right:8px;text-transform:uppercase;letter-spacing:.06em}.wt{color:#e2e8f0;padding:6px 10px;border-radius:6px;text-decoration:none}.wt:hover{background:#1e293b;color:#fff}.wtsep{width:1px;height:22px;background:#334155;margin:0 10px}.wt.on{background:#86fc0a;color:#19395f;font-weight:700}</style>
@@ -39,7 +70,7 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 <h1 style="margin:0;font-size:24px;font-weight:600;color:#19395f">Resource Centre</h1>
 <p style="margin:0;font-size:14px;font-weight:500;color:#19395f">Manage the documents, guides and menu shown on the public Resource Centre.</p>
 </div>
-<a href="#" style="height:40px;display:flex;align-items:center;gap:8px;padding:0 20px;background:#86fc0a;border-radius:8px;color:#19395f;font-size:14px;font-weight:600">+ New category</a>
+<a href="#m-newcat" style="height:40px;display:flex;align-items:center;gap:8px;padding:0 20px;background:#86fc0a;border-radius:8px;color:#19395f;font-size:14px;font-weight:600">+ New category</a>
 </div>
 
 <div role="tablist" style="display:flex;gap:32px;padding:0 20px;border-bottom:1px solid #e2e8f0;font-size:16px;flex-wrap:wrap">
@@ -52,8 +83,8 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 <div style="display:flex;flex-wrap:wrap;gap:24px;padding:20px;align-items:flex-start">
 <section aria-labelledby="ch" style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;flex-direction:column;gap:2px">
-<h2 id="ch" style="margin:0;font-size:16px;font-weight:600;color:#19395f">Topics and categories</h2>
-<p style="margin:0;font-size:13px;color:#64748b">Categories group documents and guides. Topics marked “Home” appear as cards on the Resource Centre home page.</p>
+<h2 id="ch" style="margin:0;font-size:16px;font-weight:600;color:#19395f">Categories</h2>
+<p style="margin:0;font-size:13px;color:#64748b">Every document and guide belongs to one category. A category can hold documents, guides or both. Categories marked “Home” appear as cards on the public home page.</p>
 </div>
 <div style="border:1px solid #e2e8f0;border-radius:12px;overflow-x:auto">
 <table class="t">
@@ -66,8 +97,8 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 <tr><td><span style="padding-left:24px;color:#475569">↳ Incident handling</span></td><td>4</td><td>0</td><td><span style="color:#64748b">Sub-category</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
 <tr><td><span style="padding-left:24px;color:#475569">↳ Privacy and data</span></td><td>3</td><td>0</td><td><span style="color:#64748b">Sub-category</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
 <tr><td><span style="font-weight:600;color:#020617">Templates and forms</span></td><td>9</td><td>0</td><td><span style="background:#e5f5f8;color:#025e73;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Home</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
-<tr><td><span style="font-weight:600;color:#020617">People Survey</span></td><td>2</td><td>6</td><td><span style="background:#e5f5f8;color:#025e73;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Home</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
-<tr><td><span style="font-weight:600;color:#020617">Incidents and reporting</span></td><td>1</td><td>7</td><td><span style="background:#e5f5f8;color:#025e73;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Home</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
+<tr><td><span style="font-weight:600;color:#020617">Training and awareness</span></td><td>4</td><td>5</td><td><span style="background:#e5f5f8;color:#025e73;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Home</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
+<tr><td><span style="font-weight:600;color:#020617">Legislation and standards</span></td><td>6</td><td>0</td><td><span style="background:#e5f5f8;color:#025e73;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Home</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
 <tr><td><span style="font-weight:600;color:#64748b">Archive</span></td><td>6</td><td>0</td><td><span style="background:#f1f5f9;color:#475569;font-weight:600;font-size:12px;padding:2px 8px;border-radius:999px">Hidden</span></td><td style="text-align:right"><a href="#" style="font-weight:600">Edit</a></td></tr>
 </tbody>
 </table>
@@ -86,7 +117,7 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 </div>
 <div style="display:flex;flex-direction:column;gap:6px">
 <label for="cp" style="font-weight:600;color:#020617">Parent category</label>
-<select id="cp" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>None (top-level topic)</option></select>
+<select id="cp" style="font:inherit;font-size:13px;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;background:#ffffff;color:#020617"><option>None (top-level category)</option></select>
 </div>
 <div style="display:flex;flex-direction:column;gap:8px">
 <span style="font-weight:600;color:#020617">Icon</span>
@@ -108,13 +139,24 @@ a{color:#263fe8;text-decoration:none}a:hover{color:#1e33cc}[style*="999px"]{whit
 </div>
 <p style="margin:0;color:#64748b;background:#f8fafc;border-radius:8px;padding:10px 12px;line-height:1.5">A category that still holds documents can’t be deleted. Move its documents first, or hide it instead.</p>
 <div style="display:flex;gap:12px;justify-content:flex-end;border-top:1px solid #e2e8f0;padding-top:14px;flex-wrap:wrap">
-<button type="button" style="font:inherit;font-size:14px;font-weight:600;height:40px;padding:0 20px;border:1px solid #e2e8f0;background:#ffffff;color:#19395f;border-radius:8px;cursor:pointer">Cancel</button>
-<button type="button" style="font:inherit;font-size:14px;font-weight:600;height:40px;padding:0 20px;border:none;background:#19395f;color:#ffffff;border-radius:8px;cursor:pointer">Save</button>
+<a href="#d-cat" class="lnk-del">Delete</a>
+<a href="#_" style="font-size:14px;font-weight:600;height:40px;padding:0 20px;border:1px solid #e2e8f0;background:#ffffff;color:#19395f;border-radius:8px;display:flex;align-items:center;box-sizing:border-box">Cancel</a>
+<a href="#c-savecat" style="font-size:14px;font-weight:600;height:40px;padding:0 20px;background:#19395f;color:#ffffff;border-radius:8px;display:flex;align-items:center;box-sizing:border-box">Save</a>
 </div>
 </aside>
 </div>
 </div>
 </div>
+<div class="mo" id="m-newcat" role="dialog" aria-modal="true" aria-labelledby="m-newcat-t"><div class="fm"><div class="fh"><h2 id="m-newcat-t">New category</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="fb"><div><label class="fl" for="k-n">Name <i>*</i></label><input class="fi" id="k-n" placeholder="e.g. Training and awareness" value=""></div><div><label class="fl" for="k-d">Description</label><textarea class="fi" id="k-d" rows="3" placeholder="Shown on the home page card"></textarea></div><div><label class="fl" for="k-p">Parent category</label><select class="fi" id="k-p"><option>None (top-level category)</option><option>Policies and procedures</option><option>Templates and forms</option></select></div><div><span class="fl">Icon</span><div role="radiogroup" aria-label="New category icon" style="display:flex;gap:8px;flex-wrap:wrap">
+<button type="button" aria-label="Document icon" style="width:40px;height:40px;border-radius:8px;border:2px solid #19395f;background:#fdf0fd;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#19395f" stroke-width="2" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5"></path></svg></button>
+<button type="button" aria-label="Guide icon" style="width:40px;height:40px;border-radius:8px;border:1px solid #e2e8f0;background:#ffffff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="M8 9h8M8 13h5"></path></svg></button>
+<button type="button" aria-label="People icon" style="width:40px;height:40px;border-radius:8px;border:1px solid #e2e8f0;background:#ffffff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path></svg></button>
+<button type="button" aria-label="Warning icon" style="width:40px;height:40px;border-radius:8px;border:1px solid #e2e8f0;background:#ffffff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" aria-hidden="true"><path d="M12 3 2 20h20z"></path><path d="M12 10v4"></path></svg></button>
+<button type="button" aria-label="Table icon" style="width:40px;height:40px;border-radius:8px;border:1px solid #e2e8f0;background:#ffffff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M4 10h16M10 10v10"></path></svg></button>
+</div></div><label class="fc"><input type="checkbox" checked>Show as a card on home page</label><label class="fc"><input type="checkbox" checked>Visible on public site</label></div><div class="ff"><a href="#_" class="bo">Cancel</a><a href="#c-newcat" class="bn">Save</a></div></div></div>
+<div class="mo" id="c-newcat" role="dialog" aria-modal="true" aria-labelledby="c-newcat-t"><div class="cm"><div class="mh"><h2 id="c-newcat-t">New category</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb"><p style="font-weight:600">Create “Training and awareness”?</p><p>It appears on the public home page as soon as it holds a published document or guide.</p></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bk">Create</a></div></div></div>
+<div class="mo" id="c-savecat" role="dialog" aria-modal="true" aria-labelledby="c-savecat-t"><div class="cm"><div class="mh"><h2 id="c-savecat-t">Save category</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb"><p style="font-weight:600">Save changes to “Policies and procedures”?</p><p>The new name, description and icon show on the public site straight away.</p></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bk">Save</a></div></div></div>
+<div class="mo" id="d-cat" role="dialog" aria-modal="true" aria-labelledby="d-cat-t"><div class="cm"><div class="mh"><h2 id="d-cat-t"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M11 7.79V12.83M11 15.81v-.46" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round"></path><path d="M5.48 9.86C7.89 5.12 9.09 2.75 11 2.75s3.11 2.37 5.52 7.11l.3.6c2 3.94 3 5.91 2.1 7.35-.9 1.44-3.14 1.44-7.62 1.44h-.6c-4.47 0-6.71 0-7.61-1.44-.9-1.44.1-3.41 2.1-7.35z" stroke="#DC2626" stroke-width="1.5" stroke-linejoin="round"></path></svg>Can’t delete category</h2><a href="#_" class="mx" aria-label="Close modal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a></div><div class="mb"><p style="font-weight:600">“Policies and procedures” still holds 12 documents and 3 sub-categories.</p><p>Move its documents to another category first, or hide it from the public site instead.</p></div><div class="mf"><a href="#_" class="bc">Cancel</a><a href="#_" class="bk">Hide category</a></div></div></div>
 
 <nav aria-label="Design walkthrough" class="wtbar"><span class="wtl">Public site · no login</span><a href="index.html" class="wt">1. Home</a><a href="category.html" class="wt">2. Document library</a><a href="guide.html" class="wt">3. Guide page</a><a href="faq.html" class="wt">4. FAQs</a><span class="wtsep"></span><span class="wtl" style="color:#f69bf3">Super Admin</span><a href="admin-documents.html" class="wt">5. Documents</a><a href="admin-page-builder.html" class="wt">6. Page builder</a><a href="admin-navigation.html" class="wt">7. Navigation</a><a href="admin-categories.html" class="wt on">8. Categories</a></nav>
 </body>
