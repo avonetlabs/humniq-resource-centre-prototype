@@ -2,7 +2,7 @@
 
 Clickable design walkthrough for the proposed HumnIQ Resource Centre (content management system).
 
-Open `index.html`, or the GitHub Pages link for this repository. The bar at the bottom of every page moves between the eight screens:
+Open `index.html`, or the GitHub Pages link for this repository. The bar at the bottom of every page moves between the nine screens:
 
 1. Resource Centre home (public, no login)
 2. Document library
